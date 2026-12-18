@@ -5,7 +5,6 @@
 **Оригинальные искодные коды:**  
 https://github.com/rasbt/reasoning-from-scratch
 
-
 <br>
 
 В книге «Создание модели рассуждения (с нуля)» вы изучите и поймете принципы работы большой языковой модели (LLM) с функцией рассуждения.
@@ -88,3 +87,10 @@ https://www.youtube.com/watch?v=VxfUrUrrczs
 
 **08. Distillation**  
 https://www.youtube.com/watch?v=msp69FR5NZs
+
+
+<br/>
+
+## Ссылки:
+
+[[Книга][Рашка С.] Строим LLM с нуля [RUS, 2025]](https://github.com/webmakaka/Build-a-Large-Language-Model-From-Scratch/)
